@@ -1,0 +1,11 @@
+{
+    "ip": "172.16.250.131",
+    "port": 3306,
+    "userName": "root",
+    "passWord": "Qwerty123^",
+    "dbName": "Chinook",
+    "minSize": 2,
+    "maxSize": 8,
+    "maxIdleTime": 30,
+    "timeout": 3
+}
