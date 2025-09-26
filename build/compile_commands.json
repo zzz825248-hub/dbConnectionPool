@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/Users/sa/Documents/dbproj/build",
+  "command": "/usr/bin/c++  -I/opt/homebrew/include/mysql -I/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/include -g -arch arm64 -o CMakeFiles/main.dir/main.cpp.o -c /Users/sa/Documents/dbproj/main.cpp",
+  "file": "/Users/sa/Documents/dbproj/main.cpp",
+  "output": "CMakeFiles/main.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/sa/Documents/dbproj/build",
+  "command": "/usr/bin/c++  -I/opt/homebrew/include/mysql -I/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/include -g -arch arm64 -o CMakeFiles/main.dir/MysqlConn.cpp.o -c /Users/sa/Documents/dbproj/MysqlConn.cpp",
+  "file": "/Users/sa/Documents/dbproj/MysqlConn.cpp",
+  "output": "CMakeFiles/main.dir/MysqlConn.cpp.o"
+},
+{
+  "directory": "/Users/sa/Documents/dbproj/build",
+  "command": "/usr/bin/c++  -I/opt/homebrew/include/mysql -I/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/include -g -arch arm64 -o CMakeFiles/main.dir/ConnectionPool.cpp.o -c /Users/sa/Documents/dbproj/ConnectionPool.cpp",
+  "file": "/Users/sa/Documents/dbproj/ConnectionPool.cpp",
+  "output": "CMakeFiles/main.dir/ConnectionPool.cpp.o"
+},
+{
+  "directory": "/Users/sa/Documents/dbproj/build",
+  "command": "/usr/bin/c++  -I/opt/homebrew/include/mysql -I/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/include -g -arch arm64 -o CMakeFiles/main.dir/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_reader.cpp.o -c /Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_reader.cpp",
+  "file": "/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_reader.cpp",
+  "output": "CMakeFiles/main.dir/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_reader.cpp.o"
+},
+{
+  "directory": "/Users/sa/Documents/dbproj/build",
+  "command": "/usr/bin/c++  -I/opt/homebrew/include/mysql -I/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/include -g -arch arm64 -o CMakeFiles/main.dir/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_value.cpp.o -c /Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_value.cpp",
+  "file": "/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_value.cpp",
+  "output": "CMakeFiles/main.dir/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_value.cpp.o"
+},
+{
+  "directory": "/Users/sa/Documents/dbproj/build",
+  "command": "/usr/bin/c++  -I/opt/homebrew/include/mysql -I/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/include -g -arch arm64 -o CMakeFiles/main.dir/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_writer.cpp.o -c /Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_writer.cpp",
+  "file": "/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_writer.cpp",
+  "output": "CMakeFiles/main.dir/Users/sa/Documents/安装包/jsoncpp-src-0.5.0/src/lib_json/json_writer.cpp.o"
+}
+]

@@ -1,0 +1,3 @@
+/Users/sa/Documents/dbproj/build/CMakeFiles/main.dir
+/Users/sa/Documents/dbproj/build/CMakeFiles/edit_cache.dir
+/Users/sa/Documents/dbproj/build/CMakeFiles/rebuild_cache.dir
